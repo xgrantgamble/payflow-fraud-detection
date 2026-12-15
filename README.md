@@ -52,7 +52,7 @@ This project delivers an **end-to-end analytics solution** combining SQL analysi
 | **Test Set Savings**            | $28,611                           |
 | **Projected Quarterly Savings** | $143,026                          |
 | **Annual Value Creation**       | $572,104                          |
-| **ROI**                         | 1,000% (every $1 spent saves $11) |
+| **ROI**                         | 5.0x (as shown on the dashboard)  |
 | **Margin Improvement**          | 5.2% > 7.2% (+200 bps)            |
 
 ### Income Statement (Q4 2024)
