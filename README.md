@@ -6,7 +6,7 @@
 ![XGBoost](https://img.shields.io/badge/XGBoost-2.0.3-red)
 ![Status](https://img.shields.io/badge/Status-Complete-green)
 
-**End-to-end fraud detection system combining financial modeling, machine learning, and business intelligence to identify fraud patterns and reduce losses by $143K quarterly**
+**End-to-end fraud detection system combining financial modeling, machine learning, and business intelligence to identify fraud patterns, with projected savings of about $143K per quarter on simulated data**
 
 ![PayFlow Commerce Dashboard](summary/execDashboard.png)  
 _Interactive Power BI dashboard showing Q4 2024 performance metrics_
@@ -47,7 +47,8 @@ This project delivers an **end-to-end analytics solution** combining SQL analysi
 
 | Metric                          | Value                             |
 | ------------------------------- | --------------------------------- |
-| **Fraud Detected**              | 555 of 750 cases (74% recall)     |
+| **Fraud Detected (test set)**   | 41.3% recall                      |
+| **Fraud Detected (full dataset, includes training data)** | 555 of 750 cases (74% recall) |
 | **Test Set Savings**            | $28,611                           |
 | **Projected Quarterly Savings** | $143,026                          |
 | **Annual Value Creation**       | $572,104                          |
@@ -452,7 +453,7 @@ pip install -r requirements.txt
 - [x] 14,082 synthetic transactions with realistic fraud patterns
 - [x] PostgreSQL database with 4 tables and 6 indexes
 - [x] 3 Jupyter notebooks (fully documented)
-- [x] XGBoost model (89% test accuracy, 74% recall)
+- [x] XGBoost model (89% test accuracy, 41% test-set recall)
 - [x] 6 engineered features
 - [x] 8 SQL analytical queries
 - [x] Power BI dashboard (2 pages)
@@ -532,7 +533,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange?style=flat&logo=jupyter)
 ![Lines of Code](https://img.shields.io/badge/Lines_of_Code-2500+-green)
 ![Transactions](https://img.shields.io/badge/Transactions-14K-purple)
-![Fraud Detected](https://img.shields.io/badge/Fraud_Detected-555%2F750-red)
+![Fraud Detected](https://img.shields.io/badge/Test_Set_Recall-41%25-red)
 
 ---
 
